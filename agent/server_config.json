@@ -1,0 +1,31 @@
+{
+    "mcpServers": {
+        "Fetch MCP Server": {
+            "command": "uvx",
+            "args": ["mcp-server-fetch"]
+        },
+        "arXiv MCP Server": {
+            "command": "python",
+            "args": ["servers/server.py"],
+            "env": {
+                "DOWNLOAD_PATH": "."
+            }
+        },
+        "Filesystem MCP Server": {
+            "command": "npx",
+            "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+        },
+        "SQLite MCP Server": {
+            "command": "uvx",
+            "args": [
+                "mcp-server-sqlite",
+                "--db-path",
+                "./db.sqlite"
+            ]
+        },
+        "Time MCP Server": {
+            "command": "uvx",
+            "args": ["mcp-server-time"]
+        }
+    }
+}

@@ -1,0 +1,9 @@
+pocketflow
+gradio
+PyYAML
+numpy
+mcp
+feedparser #for arxiv server
+pymupdf #for arxiv server
+
+
